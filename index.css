@@ -42,6 +42,11 @@ p {
   color: white;
 }
 
+#input::placeholder {
+  color: white;
+  opacity: 0.5;
+}
+
 #convert-btn {
   background-color: white;
   color: #3D3D3D;
