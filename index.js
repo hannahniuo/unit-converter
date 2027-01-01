@@ -11,7 +11,13 @@ const kiloToPound =  2.204
 convertBtn.addEventListener("click", function() {
     let baseValue = inputEl.value
     
-    lengthEl.textContent = `${baseValue} meters = ${(baseValue * meterToFeet).toFixed(3)} feet | ${baseValue} feet = ${(baseValue / meterToFeet).toFixed(3)} meters`
-    volumeEl.textContent = `${baseValue} liters = ${(baseValue * literToGallon).toFixed(3)} gallons | ${baseValue} gallons = ${(baseValue / literToGallon).toFixed(3)} liters`
-    massEl.textContent = `${baseValue} kilograms = ${(baseValue * kiloToPound).toFixed(3)} pounds | ${baseValue} pounds = ${(baseValue / kiloToPound).toFixed(3)} kilograms`
+    if (baseValue === "1") {
+        lengthEl.textContent = `${baseValue} meter = ${(baseValue * meterToFeet).toFixed(3)} feet | ${baseValue} feet = ${(baseValue / meterToFeet).toFixed(3)} meters`
+        volumeEl.textContent = `${baseValue} liter = ${(baseValue * literToGallon).toFixed(3)} gallons | ${baseValue} gallon = ${(baseValue / literToGallon).toFixed(3)} liters`
+        massEl.textContent = `${baseValue} kilogram = ${(baseValue * kiloToPound).toFixed(3)} pounds | ${baseValue} pound = ${(baseValue / kiloToPound).toFixed(3)} kilograms`
+    } else {
+        lengthEl.textContent = `${baseValue} meters = ${(baseValue * meterToFeet).toFixed(3)} feet | ${baseValue} feet = ${(baseValue / meterToFeet).toFixed(3)} meters`
+        volumeEl.textContent = `${baseValue} liters = ${(baseValue * literToGallon).toFixed(3)} gallons | ${baseValue} gallons = ${(baseValue / literToGallon).toFixed(3)} liters`
+        massEl.textContent = `${baseValue} kilograms = ${(baseValue * kiloToPound).toFixed(3)} pounds | ${baseValue} pounds = ${(baseValue / kiloToPound).toFixed(3)} kilograms`
+    }
 })
